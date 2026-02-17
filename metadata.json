@@ -1,0 +1,7 @@
+{
+  "name": "The Forever Promise",
+  "description": "A luxury, cinematic birthday and proposal experience for your special someone.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
